@@ -14,12 +14,16 @@ computed by the generator from those rows. No project descriptions, no photos, n
 
 ## Result
 
-* 7 editions: 2020, 2021, 2022, 2023, 2025, 2026, 2027. The dataset has no 2024 edition.
+* 7 editions: 2020, 2021, 2022, 2023, 2025, 2026, 2027.
 * 115 projects on the ballot, each with a link to its page on the official platform.
 * 32 winning projects ("Wybrany do realizacji"); 27 of them checked for public evidence of realisation.
 
-Built and maintained by Proch PC (PPC). All data comes from public sources. Most commits are
-co-authored with AI coding agents; the `Co-Authored-By` lines in the commit history show which.
+Edition years are the labels used by the platform. Each edition was voted in September of the
+previous year (the 2025 edition in September 2024). The dataset has no 2024 edition and no vote
+in September 2023; the repository does not record the reason.
+
+Built and maintained by Proch PC (PPC) from public sources, with most commits co-authored by
+AI coding agents (see the `Co-Authored-By` lines in the commit history).
 
 ## What it does
 
