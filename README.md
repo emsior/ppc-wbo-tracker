@@ -1,11 +1,25 @@
 # ppc-wbo-tracker
 
+[![CI](https://github.com/emsior/ppc-wbo-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/emsior/ppc-wbo-tracker/actions/workflows/ci.yml)
+
+Live: https://emsior.github.io/ppc-wbo-tracker/
+
 **Facts-only, static tracker of the Wałbrzych participatory budget (Wałbrzyski Budżet Obywatelski, WBO).**
-Projects on the ballot, planned costs, official voting results, turnout statistics and the full
-history of editions (2020 → current) — every number links back to its page on the official
-platform. No project descriptions, no photos, no opinions.
+Projects on the ballot, planned costs, official voting results, turnout statistics and the
+history of editions (2020 → current). Every project row and every edition row links to its
+source page on the official platform. Totals (for example the planned cost of winners) are
+computed by the generator from those rows. No project descriptions, no photos, no opinions.
 
 > Polish summary / streszczenie po polsku: [niżej](#po-polsku).
+
+## Result
+
+* 7 editions: 2020, 2021, 2022, 2023, 2025, 2026, 2027. The dataset has no 2024 edition.
+* 115 projects on the ballot, each with a link to its page on the official platform.
+* 32 winning projects ("Wybrany do realizacji"); 27 of them checked for public evidence of realisation.
+
+Built and maintained by Proch PC (PPC). All data comes from public sources. Most commits are
+co-authored with AI coding agents; the `Co-Authored-By` lines in the commit history show which.
 
 ## What it does
 
@@ -75,8 +89,8 @@ MIT — see [LICENSE](LICENSE). Data on the page remains subject to the rules of
 
 **ppc-wbo-tracker** to niezależne, neutralne zestawienie faktów o Wałbrzyskim Budżecie
 Obywatelskim: projekty na listach do głosowania, planowane koszty, oficjalne wyniki, frekwencja
-i historia edycji od 2020 r. Każda liczba prowadzi do strony źródłowej na oficjalnej platformie
-`wbo.walbrzych.eu`. Nie kopiujemy opisów projektów, załączników ani zdjęć (należą do autorów),
+i historia edycji od 2020 r. Każdy wiersz projektu i edycji prowadzi do strony źródłowej na
+oficjalnej platformie `wbo.walbrzych.eu`; sumy liczy generator z tych wierszy. Nie kopiujemy opisów projektów, załączników ani zdjęć (należą do autorów),
 nie publikujemy danych osobowych wnioskodawców i niczego nie oceniamy.
 
 Dodatkowo tabela **„Co wiadomo o realizacji zwycięskich projektów”** zbiera wyłącznie publiczne,
