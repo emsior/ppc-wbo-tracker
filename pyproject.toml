@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "ppc-wbo-tracker"
 version = "0.1.0"
-description = "Neutral, static tracker of the Wałbrzych participatory budget (WBO): projects, votes, turnout and history — facts only, every number linked to its public source."
+description = "Neutral, static tracker of the Wałbrzych participatory budget (WBO): projects, votes, turnout and history — facts only; every project and edition row links to its official source page."
 readme = "README.md"
 requires-python = ">=3.12"
 license = { text = "MIT" }
