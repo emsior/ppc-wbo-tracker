@@ -1,11 +1,32 @@
 # ppc-wbo-tracker
 
+[![CI](https://github.com/emsior/ppc-wbo-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/emsior/ppc-wbo-tracker/actions/workflows/ci.yml)
+
+Live: https://emsior.github.io/ppc-wbo-tracker/
+
 **Facts-only, static tracker of the Wałbrzych participatory budget (Wałbrzyski Budżet Obywatelski, WBO).**
-Projects on the ballot, planned costs, official voting results, turnout statistics and the full
-history of editions (2020 → current) — every number links back to its page on the official
-platform. No project descriptions, no photos, no opinions.
+Projects on the ballot, planned costs, official voting results, turnout statistics and the
+history of editions (2020 → current). Every project row and every edition row links to its
+source page on the official platform. Totals (for example the planned cost of winners) are
+computed by the generator from those rows. No project descriptions, no photos, no opinions.
 
 > Polish summary / streszczenie po polsku: [niżej](#po-polsku).
+
+## Result
+
+* 7 editions: 2020, 2021, 2022, 2023, 2025, 2026, 2027.
+* 115 projects on the ballot, each with a link to its page on the official platform.
+* 32 winning projects ("Wybrany do realizacji"). The 27 winners of the 2020–2026 editions were checked on 2026-10-02 for public evidence of realisation: 9 realised and 13 in progress according to the cited sources, 5 with no public information found. The 5 winners of the 2027 edition have not been checked yet.
+
+Sources of these counts: [`data/wbo.json`](data/wbo.json), generated on 2026-10-18 (editions, projects,
+winners), and [`data/realization.json`](data/realization.json) (realisation checks).
+
+Edition years are the labels used by the platform. Each edition was voted in September of the
+previous year (the 2025 edition in September 2024). The dataset has no 2024 edition and no vote
+in September 2023; the repository does not record the reason.
+
+Built and maintained by Proch PC (PPC) from public sources, with most commits co-authored by
+AI coding agents (see the `Co-Authored-By` lines in the commit history).
 
 ## What it does
 
@@ -75,9 +96,11 @@ MIT — see [LICENSE](LICENSE). Data on the page remains subject to the rules of
 
 **ppc-wbo-tracker** to niezależne, neutralne zestawienie faktów o Wałbrzyskim Budżecie
 Obywatelskim: projekty na listach do głosowania, planowane koszty, oficjalne wyniki, frekwencja
-i historia edycji od 2020 r. Każda liczba prowadzi do strony źródłowej na oficjalnej platformie
-`wbo.walbrzych.eu`. Nie kopiujemy opisów projektów, załączników ani zdjęć (należą do autorów),
+i historia edycji od 2020 r. Każdy wiersz projektu i edycji prowadzi do strony źródłowej na
+oficjalnej platformie `wbo.walbrzych.eu`; sumy liczy generator z tych wierszy. Nie kopiujemy opisów projektów, załączników ani zdjęć (należą do autorów),
 nie publikujemy danych osobowych wnioskodawców i niczego nie oceniamy.
+
+Stan danych według `data/wbo.json` z 18.10.2026: 7 edycji (2020–2023 i 2025–2027), 115 projektów na listach, 32 wybrane do realizacji. Według `data/realization.json` 27 z nich sprawdzono 02.10.2026 pod kątem publicznych informacji o realizacji. Rok edycji to etykieta z platformy: głosowanie odbywa się we wrześniu roku poprzedniego, a edycji 2024 w danych nie ma. Większość commitów współtworzyły agenty AI (stopki `Co-Authored-By`).
 
 Dodatkowo tabela **„Co wiadomo o realizacji zwycięskich projektów”** zbiera wyłącznie publiczne,
 datowane informacje o losach projektów po głosowaniu (plik `data/realization.json`). Brak wpisu

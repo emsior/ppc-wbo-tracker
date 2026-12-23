@@ -4,6 +4,14 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+### Changed
+- README: live link and CI badge under the title, a "Result" section with counts from
+  `data/wbo.json` and `data/realization.json`, a note on edition years, the author role and the
+  same data summary in Polish.
+- README and the package description in `pyproject.toml` no longer say that every number links
+  to its source: every project row and every edition row links to its page on the official
+  platform, and totals are computed from those rows.
+
 ### Fixed
 - Parser hardening after an external code review (8 edge cases): dot thousands separators in
   costs, comma before time in Polish timestamps, calendar validation of `DD.MM.YYYY` dates,
