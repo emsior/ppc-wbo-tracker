@@ -100,7 +100,7 @@ i historia edycji od 2020 r. Każdy wiersz projektu i edycji prowadzi do strony 
 oficjalnej platformie `wbo.walbrzych.eu`; sumy liczy generator z tych wierszy. Nie kopiujemy opisów projektów, załączników ani zdjęć (należą do autorów),
 nie publikujemy danych osobowych wnioskodawców i niczego nie oceniamy.
 
-Stan danych według `data/wbo.json` z 18.10.2026: 7 edycji (2020–2023 i 2025–2027), 115 projektów na listach, 32 wybrane do realizacji; 27 z nich sprawdzono 02.10.2026 pod kątem publicznych informacji o realizacji. Rok edycji to etykieta z platformy: głosowanie odbywa się we wrześniu roku poprzedniego, a edycji 2024 w danych nie ma. Większość commitów współtworzyły agenty AI (stopki `Co-Authored-By`).
+Stan danych według `data/wbo.json` z 18.10.2026: 7 edycji (2020–2023 i 2025–2027), 115 projektów na listach, 32 wybrane do realizacji. Według `data/realization.json` 27 z nich sprawdzono 02.10.2026 pod kątem publicznych informacji o realizacji. Rok edycji to etykieta z platformy: głosowanie odbywa się we wrześniu roku poprzedniego, a edycji 2024 w danych nie ma. Większość commitów współtworzyły agenty AI (stopki `Co-Authored-By`).
 
 Dodatkowo tabela **„Co wiadomo o realizacji zwycięskich projektów”** zbiera wyłącznie publiczne,
 datowane informacje o losach projektów po głosowaniu (plik `data/realization.json`). Brak wpisu
