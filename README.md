@@ -6,8 +6,8 @@ Live: https://emsior.github.io/ppc-wbo-tracker/
 
 **Facts-only, static tracker of the Wałbrzych participatory budget (Wałbrzyski Budżet Obywatelski, WBO).**
 Projects on the ballot, planned costs, official voting results, turnout statistics and the
-history of editions (2020 → current). Every project row and every edition row links to its
-source page on the official platform. Totals (for example the planned cost of winners) are
+history of editions (2020 → current). Every project row, and every edition row
+once its results are announced, links to its source page on the official platform. Totals (for example the planned cost of winners) are
 computed by the generator from those rows. No project descriptions, no photos, no opinions.
 
 > Polish summary / streszczenie po polsku: [niżej](#po-polsku).
@@ -96,11 +96,11 @@ MIT — see [LICENSE](LICENSE). Data on the page remains subject to the rules of
 
 **ppc-wbo-tracker** to niezależne, neutralne zestawienie faktów o Wałbrzyskim Budżecie
 Obywatelskim: projekty na listach do głosowania, planowane koszty, oficjalne wyniki, frekwencja
-i historia edycji od 2020 r. Każdy wiersz projektu i edycji prowadzi do strony źródłowej na
+i historia edycji od 2020 r. Każdy projekt i każda edycja z ogłoszonymi wynikami ma link do strony źródłowej na
 oficjalnej platformie `wbo.walbrzych.eu`; sumy liczy generator z tych wierszy. Nie kopiujemy opisów projektów, załączników ani zdjęć (należą do autorów),
 nie publikujemy danych osobowych wnioskodawców i niczego nie oceniamy.
 
-Stan danych według `data/wbo.json` z 18.10.2026: 7 edycji (2020–2023 i 2025–2027), 115 projektów na listach, 32 wybrane do realizacji. Według `data/realization.json` 27 z nich sprawdzono 02.10.2026 pod kątem publicznych informacji o realizacji: 9 zrealizowanych według cytowanych źródeł, 13 ze statusem „w trakcie” (status ten obejmuje także sam plan w budżecie miasta lub podpisaną umowę, więc nie musi oznaczać rozpoczętych prac) i 5 bez znalezionych publicznych informacji. Rok edycji to etykieta z platformy: głosowanie odbywa się we wrześniu roku poprzedniego, a edycji 2024 w danych nie ma. Większość commitów współtworzyły agenty AI (stopki `Co-Authored-By`).
+Stan danych według `data/wbo.json` z 18.10.2026: 7 edycji (2020–2023 i 2025–2027), 115 projektów na listach, 32 wybrane do realizacji. Według `data/realization.json` 27 z nich sprawdzono 02.10.2026 pod kątem publicznych informacji o realizacji: 9 zrealizowanych według cytowanych źródeł, 13 ze statusem „w trakcie” (status ten obejmuje także sam plan w budżecie miasta lub podpisaną umowę, więc nie musi oznaczać rozpoczętych prac) i 5 bez znalezionych publicznych informacji. Pięciu zwycięzców edycji 2027 jeszcze nie sprawdzono. Rok edycji to etykieta z platformy: głosowanie odbywa się we wrześniu roku poprzedniego, a edycji 2024 w danych nie ma. Większość commitów współtworzyły agenty AI (stopki `Co-Authored-By`).
 
 Dodatkowo tabela **„Co wiadomo o realizacji zwycięskich projektów”** zbiera wyłącznie publiczne,
 datowane informacje o losach projektów po głosowaniu (plik `data/realization.json`). Brak wpisu

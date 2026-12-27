@@ -145,6 +145,10 @@ def test_render_site_escapes_and_contains_sections() -> None:
     assert "(wspólna realizacja &lt;dwóch&gt; projektów)" in html
     assert "Procedura: 1 z 1 zwycięzców sprawdzono" in html and "02.10.2026" in html
     assert 'lang="pl"' in html
+    assert "każda liczba" not in html
+    assert "Każdy wiersz prowadzi do strony projektu" not in html
+    assert "każdy projekt i każda edycja z ogłoszonymi wynikami ma link" in html
+    assert "sumy liczy generator z tych danych" in html
 
 
 def test_write_csv(tmp_path: Path) -> None:
