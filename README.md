@@ -16,7 +16,7 @@ computed by the generator from those rows. No project descriptions, no photos, n
 
 * 7 editions: 2020, 2021, 2022, 2023, 2025, 2026, 2027.
 * 115 projects on the ballot, each with a link to its page on the official platform.
-* 32 winning projects ("Wybrany do realizacji"). The 27 winners of the 2020–2026 editions were checked on 2026-10-02 for public evidence of realisation: 9 realised and 13 in progress according to the cited sources, 5 with no public information found. The 5 winners of the 2027 edition have not been checked yet.
+* 32 winning projects ("Wybrany do realizacji"). The 27 winners of the 2020–2026 editions were checked on 2026-10-02 for public evidence of realisation: 9 realised according to the cited sources, 13 classified as "in progress" (a status that also covers a project that is only planned in the city budget or has a signed contract, so it does not necessarily mean that construction has started), and 5 with no public information found. The 5 winners of the 2027 edition have not been checked yet.
 
 Sources of these counts: [`data/wbo.json`](data/wbo.json), generated on 2026-10-18 (editions, projects,
 winners), and [`data/realization.json`](data/realization.json) (realisation checks).
@@ -100,7 +100,7 @@ i historia edycji od 2020 r. Każdy wiersz projektu i edycji prowadzi do strony 
 oficjalnej platformie `wbo.walbrzych.eu`; sumy liczy generator z tych wierszy. Nie kopiujemy opisów projektów, załączników ani zdjęć (należą do autorów),
 nie publikujemy danych osobowych wnioskodawców i niczego nie oceniamy.
 
-Stan danych według `data/wbo.json` z 18.10.2026: 7 edycji (2020–2023 i 2025–2027), 115 projektów na listach, 32 wybrane do realizacji. Według `data/realization.json` 27 z nich sprawdzono 02.10.2026 pod kątem publicznych informacji o realizacji. Rok edycji to etykieta z platformy: głosowanie odbywa się we wrześniu roku poprzedniego, a edycji 2024 w danych nie ma. Większość commitów współtworzyły agenty AI (stopki `Co-Authored-By`).
+Stan danych według `data/wbo.json` z 18.10.2026: 7 edycji (2020–2023 i 2025–2027), 115 projektów na listach, 32 wybrane do realizacji. Według `data/realization.json` 27 z nich sprawdzono 02.10.2026 pod kątem publicznych informacji o realizacji: 9 zrealizowanych według cytowanych źródeł, 13 ze statusem „w trakcie” (status ten obejmuje także sam plan w budżecie miasta lub podpisaną umowę, więc nie musi oznaczać rozpoczętych prac) i 5 bez znalezionych publicznych informacji. Rok edycji to etykieta z platformy: głosowanie odbywa się we wrześniu roku poprzedniego, a edycji 2024 w danych nie ma. Większość commitów współtworzyły agenty AI (stopki `Co-Authored-By`).
 
 Dodatkowo tabela **„Co wiadomo o realizacji zwycięskich projektów”** zbiera wyłącznie publiczne,
 datowane informacje o losach projektów po głosowaniu (plik `data/realization.json`). Brak wpisu
