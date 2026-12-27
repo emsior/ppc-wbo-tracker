@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WBO Tracker — Wałbrzyski Budżet Obywatelski w liczbach</title>
-<meta name="description" content="Niezależne, neutralne zestawienie faktów o Wałbrzyskim Budżecie Obywatelskim: projekty, koszty, głosy, frekwencja i historia edycji — każda liczba z linkiem do oficjalnego źródła.">
+<meta name="description" content="Niezależne, neutralne zestawienie faktów o Wałbrzyskim Budżecie Obywatelskim: projekty, koszty, głosy, frekwencja i historia edycji — linki w wierszach projektów i edycji prowadzą do oficjalnych źródeł, a sumy zbiorcze oblicza generator.">
 <style>${css}</style>
 </head>
 <body>
 <main>
 <header>
 <h1>WBO Tracker — Wałbrzyski Budżet Obywatelski w liczbach</h1>
-<p class="lead">Niezależne zestawienie <strong>faktów</strong> z oficjalnej platformy <a href="${source_url}" rel="noopener">wbo.walbrzych.eu</a>: projekty na listach, koszty, wyniki głosowań, frekwencja i historia edycji. Bez opisów projektów, bez zdjęć, bez ocen — każda liczba prowadzi do źródła.</p>
+<p class="lead">Niezależne zestawienie <strong>faktów</strong> z oficjalnej platformy <a href="${source_url}" rel="noopener">wbo.walbrzych.eu</a>: projekty na listach, koszty, wyniki głosowań, frekwencja i historia edycji. Bez opisów projektów, bez zdjęć, bez ocen — linki w wierszach projektów i edycji prowadzą do oficjalnych źródeł, a sumy zbiorcze oblicza generator na podstawie tych wierszy.</p>
 <p class="muted">Stan danych: <time datetime="${generated_at}">${generated_at_pl}</time> · Zestawienie prywatne (PPC), niepowiązane z Urzędem Miejskim w Wałbrzychu · Błąd w danych? <a href="https://github.com/emsior/ppc-wbo-tracker/issues">zgłoś</a>.</p>
 </header>
 
@@ -33,7 +33,7 @@ ${editions}
 <h2 id="zrodla">Źródła i zasady</h2>
 <ul>
 <li>Dane pochodzą wyłącznie z oficjalnej platformy <a href="${source_url}" rel="noopener">${source_name}</a> (oprogramowanie: ${platform}). Zestawienie zawiera tylko fakty: numer, tytuł jako identyfikator, obszar, planowany koszt, status, miejsce, liczbę głosów oraz statystyki głosowania. Nie kopiujemy opisów projektów, załączników ani zdjęć — należą do ich autorów.</li>
-<li>Każdy wiersz prowadzi do strony projektu na platformie. W razie rozbieżności źródłem prawdy jest platforma Urzędu Miejskiego.</li>
+<li>Wiersze projektów i edycji zawierają linki do właściwych stron oficjalnej platformy. Sumy i zestawienia obszarów są obliczane z danych; informacje o realizacji mogą odsyłać do dodatkowych publicznych, datowanych źródeł. W razie rozbieżności źródłem prawdy jest platforma Urzędu Miejskiego.</li>
 <li>Nie publikujemy danych osobowych wnioskodawców. Nie oceniamy projektów ani decyzji — zestawienie jest neutralne.</li>
 <li>Strony pobrano: ${sources_list}</li>
 <li>Kod i dane: <a href="https://github.com/emsior/ppc-wbo-tracker">github.com/emsior/ppc-wbo-tracker</a> (MIT). Dane w formacie JSON i CSV są w katalogu <code>data/</code>.</li>

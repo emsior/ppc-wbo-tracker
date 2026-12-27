@@ -18,6 +18,9 @@ All notable changes to this project are documented here. Format: [Keep a Changel
   archive links without trailing slash, `project-nr`/`project_nr` class variants, statistics
   fallback no longer concatenates all numbers, schedule steps without a space after the number
   and with 1-digit day/month.
+- Page template no longer claims that every number links to a source: the meta description and
+  the lead now say that row links lead to the official source and that aggregate totals are
+  computed by the generator. Covered by a renderer regression test.
 
 ## [0.1.0] — 2026-10-02
 
