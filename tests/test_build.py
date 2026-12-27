@@ -147,8 +147,8 @@ def test_render_site_escapes_and_contains_sections() -> None:
     assert 'lang="pl"' in html
     assert "każda liczba" not in html
     assert "Każdy wiersz prowadzi do strony projektu" not in html
-    assert "linki w wierszach projektów i edycji prowadzą do oficjalnych źródeł" in html
-    assert "sumy zbiorcze oblicza generator na podstawie tych wierszy" in html
+    assert "każdy projekt i każda edycja z ogłoszonymi wynikami ma link" in html
+    assert "sumy liczy generator z tych danych" in html
 
 
 def test_write_csv(tmp_path: Path) -> None:

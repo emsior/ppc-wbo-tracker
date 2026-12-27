@@ -6,8 +6,8 @@ Live: https://emsior.github.io/ppc-wbo-tracker/
 
 **Facts-only, static tracker of the Wałbrzych participatory budget (Wałbrzyski Budżet Obywatelski, WBO).**
 Projects on the ballot, planned costs, official voting results, turnout statistics and the
-history of editions (2020 → current). Every project row and every edition row links to its
-source page on the official platform. Totals (for example the planned cost of winners) are
+history of editions (2020 → current). Every project row, and every edition row
+once its results are announced, links to its source page on the official platform. Totals (for example the planned cost of winners) are
 computed by the generator from those rows. No project descriptions, no photos, no opinions.
 
 > Polish summary / streszczenie po polsku: [niżej](#po-polsku).
@@ -96,7 +96,7 @@ MIT — see [LICENSE](LICENSE). Data on the page remains subject to the rules of
 
 **ppc-wbo-tracker** to niezależne, neutralne zestawienie faktów o Wałbrzyskim Budżecie
 Obywatelskim: projekty na listach do głosowania, planowane koszty, oficjalne wyniki, frekwencja
-i historia edycji od 2020 r. Każdy wiersz projektu i edycji prowadzi do strony źródłowej na
+i historia edycji od 2020 r. Każdy projekt i każda edycja z ogłoszonymi wynikami ma link do strony źródłowej na
 oficjalnej platformie `wbo.walbrzych.eu`; sumy liczy generator z tych wierszy. Nie kopiujemy opisów projektów, załączników ani zdjęć (należą do autorów),
 nie publikujemy danych osobowych wnioskodawców i niczego nie oceniamy.
 
